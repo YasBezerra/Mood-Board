@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Como estou hoje?</h1>
+
+    <div class="caixa">
+        <div id="emoji">😁</div>
+
+        <!-- Slider -->
+
+            <input
+                type="range" 
+                id="humor" 
+                min="0" 
+                max="3" 
+                value="0"
+            >
+
+            <!-- Botão -->
+            <button id="btnMostrar">Mostrar Mensagem</button> 
+        </div>
+
+        <!-- Mensagem -->
+        <p id="mensagem"></p>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>

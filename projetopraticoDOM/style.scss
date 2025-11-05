@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: beige;
+    margin: 3%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+h1 {
+    padding: 3%;
+    margin: 3%;
+}
+
+.caixa {
+    width: 80%;
+    border: 2px solid wheat;
+    border-radius: 5%;
+    padding: 5%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#emoji {
+    font-size: 4rem;
+}
+
+#humor {
+  -webkit-appearance: none;
+  width: 20%;
+  height: 8px;
+  border-radius: 5px;
+  background: #b1a06b; /* 💛 cor da barra */
+  outline: none;
+  transition: background 0.3s;
+}
+
+#btnMostrar {
+    width: 160px;
+    height: 40px;
+    border-radius: 20%;
+    border: 2px solid wheat;
+    background-color: whitesmoke;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+
+}
+
+#mensagem {
+    padding: 5%;
+    font-size: 1.2rem;
+}
